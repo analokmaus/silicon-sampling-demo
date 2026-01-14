@@ -1,0 +1,14 @@
+city_path: "cities/tiny_city.json"
+dataset_dir: "datasets/v1"
+output_dir: "results/baseline_v0"
+generator_model_config: 
+  model: "openai/gpt-5-mini"
+  temperature: 1.0
+  max_tokens: 32000
+  cache: False
+judge_model_config:
+  model: "openai/gpt-5-nano"
+  temperature: 1.0
+  max_tokens: 32000
+  cache: True
+num_threads: 50
